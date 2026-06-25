@@ -14,7 +14,7 @@ https://my-flask-app-dnahh6hpg9esfhfw.centralindia-01.azurewebsites.net
 ## 📸 Screenshots
 
 ### Live App
-![Live App](screenshots/Live app.png)
+![Live App](screenshots/app.png)
 
 ### Azure DevOps Pipeline
 ![Azure DevOps](screenshots/azuredevops.png)
