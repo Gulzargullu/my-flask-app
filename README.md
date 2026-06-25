@@ -10,6 +10,18 @@ App Service on every code push.
 ## 🌐 Live URL
 https://my-flask-app-dnahh6hpg9esfhfw.centralindia-01.azurewebsites.net
 
+
+## 📸 Screenshots
+
+### Live App
+![Live App](screenshots/Live app.png)
+
+### Azure DevOps Pipeline
+![Azure DevOps](screenshots/azuredevops.png)
+
+### GitHub Actions Pipeline
+![GitHub Actions](screenshots/githubactions.png)
+
 ---
 
 ## 📌 Project Highlights
